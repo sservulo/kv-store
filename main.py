@@ -36,4 +36,4 @@ def get_item(req: GetRequest):
     # If no entry found, raise code
     if not result:
         raise HTTPException(status_code=404, detail="No value found")
-    return {"value": result[0]}
+    return result[0]
