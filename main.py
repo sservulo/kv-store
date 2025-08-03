@@ -1,7 +1,8 @@
 from fastapi import FastAPI, HTTPException, status
 from pydantic import BaseModel
-import redis
 from threading import Lock
+import redis
+
 
 app = FastAPI()
 
